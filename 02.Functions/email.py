@@ -5,4 +5,4 @@ def send_email(subject, body, to, cc=None):
         print(f"Sending email to: {to} with CC: {cc}")
 
 send_email("Meeting Reminder","Dont forget the metting at 10 am","example@example.com")
-send_email("Meeting Reminder","Dont forget the metting at 10 am","example@example.com",cc="someone_else@example.com")
+send_email("Project update","Dont forget the metting at 10 am","example@example.com",cc="someone_else@example.com")
