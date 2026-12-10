@@ -35,17 +35,19 @@ white_tea.quantity = 50
 white_tea.location = "Store A"
 
 white_tea.weight = 0.5 #adding a new attribute "weight" to the Product
-
-print(f"Product name: {white_tea.name}")
-print(f"Product price: {white_tea.price}")
-print(f"Product quantity: {white_tea.quantity}")
-print(f"Product location: {white_tea.location}")
-print("-------------------")
+white_tea.print()
 
 black_tea = Product("Black Tea",133.5,5)
 black_tea.print()
 
-green_tea = Product("Green Tea",)
+black_tea.apply_discount(10)  # Apply a 10% discount to the black tea product
+black_tea.print()
 
+green_tea = Product("Green Tea", 140.2, 0, "Store A")
+green_tea.print()
 
+if not green_tea.is_in_stock():
+    green_tea.restock(20)  # Restock the green tea product with 20 additional units
 
+print("---------------------")
+print(f"Updated Product Quantity: {green_tea.quantity}")
